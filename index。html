@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy - Fan Art Elegance</title>
+  <style>
+    /* 1. 基础重置，确保跨设备一致性 */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    /* 2. 整体页面的暗色背景 (模仿图片最外层) */
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji";
+      background-color: #333333;
+      /* 暗灰色背景 */
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      padding: 20px;
+      /* 移动端留白 */
+    }
+
+    /* 3. 中间的白色圆角卡片 (模仿图片内部容器) */
+    .container {
+      background-color: #ffffff;
+      /* 纯白卡片 */
+      width: 100%;
+      max-width: 650px;
+      /* 限制最大宽度，保持可读性 */
+      border-radius: 12px;
+      /* 圆角 */
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+      /* 淡淡的阴影，增加层次感 */
+      overflow: hidden;
+      /* 确保内容不超出圆角 */
+    }
+
+    /* 4. 卡片上方的“Privacy Policy”标题 */
+    .header-title {
+      text-align: center;
+      font-size: 24px;
+      font-weight: 600;
+      padding: 20px 0;
+    }
+
+    /* 5. 协议内容区域的排版 */
+    .content {
+      padding: 10px 30px;
+      /* 内部留白 */
+      color: #333333;
+      line-height: 1.6;
+      text-align: left;
+      /* 文字左对齐 */
+      padding-top: 0;
+    }
+
+    /* 6. 标题和段落样式 */
+    h1,
+    h2,
+    h3 {
+      margin-bottom: 10px;
+      color: #000000;
+    }
+
+    h2 {
+      font-size: 18px;
+      border-bottom: 1px solid #eee;
+    }
+
+    h3 {
+      font-size: 16px;
+      margin-top: 20px;
+    }
+
+    p {
+      margin-bottom: 15px;
+      font-size: 15px;
+    }
+
+    /* 7. 列表样式 */
+    ul {
+      margin-left: 20px;
+      margin-bottom: 15px;
+      list-style-type: disc;
+    }
+
+    li {
+      margin-bottom: 5px;
+      font-size: 15px;
+    }
+
+    /* 8. 联系信息强调 */
+    .contact-box {
+      background-color: #f4f4f4;
+      padding: 10px 0px;
+      border-radius: 6px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="container">
+    <div class="header-title">Privacy Policy</div>
+
+    <div class="content">
+      <p>This Privacy Policy explains how we handle information when you use the Fan Art Elegance application (“the
+        App”).</p>
+
+      <h2>1. Information We Collect</h2>
+      <p>We do not require users to create an account.</p>
+      <p>We do not collect personally identifiable information such as:</p>
+      <ul>
+        <li>Name</li>
+        <li>Email address</li>
+        <li>Phone number</li>
+        <li>Location</li>
+        <li>Contacts</li>
+      </ul>
+
+      <h2>2. Local Data Storage</h2>
+      <p>The App may store the following data locally on your device:</p>
+      <ul>
+        <li>Created fan artworks</li>
+        <li>App preferences (such as settings or selected styles)</li>
+        <li>Cached resources to improve performance</li>
+      </ul>
+      <p>This data remains on your device unless you choose to delete the App.</p>
+
+      <h2>3. No Personal Data Sharing</h2>
+      <p>We do not sell, rent, or share your personal data with third parties.</p>
+
+      <h2>4. Third-Party Services</h2>
+      <p>The App does not integrate third-party advertising SDKs or tracking services.</p>
+      <p>If future analytics tools are introduced, they will be used only to improve app stability and performance, and
+        will not collect personally identifiable information.</p>
+
+      <h2>5. Data Security</h2>
+      <p>We take reasonable technical measures to ensure that locally stored data is protected against unauthorized
+        access, alteration, or destruction.</p>
+      <p>However, no method of digital storage is completely secure.</p>
+
+      <h2>6. Children's Privacy</h2>
+      <p>The App does not knowingly collect any personal information from children.</p>
+      <p>Since no account system or personal data collection exists, the App is safe for general audiences.</p>
+
+      <h2>7. Your Rights</h2>
+      <p>Because we do not collect personal data, there is no personal information to access, modify, or delete on our
+        servers.</p>
+      <p>Users may remove all locally stored data by uninstalling the App.</p>
+
+      <h2>8. Changes to This Policy</h2>
+      <p>We may update this Privacy Policy from time to time. Any changes will be reflected within the App or on the
+        store listing page.</p>
+
+      <h2>9. Contact Us</h2>
+      <p>If you have any questions about this Privacy Policy, you may contact us at:</p>
+      <div class="contact-box">
+        <p style="margin-bottom: 0;"><strong>Email:</strong> fryavlrpjfj@hotmail.com</p>
+      </div>
+    </div>
+  </div>
+</body>
+
+</html>
